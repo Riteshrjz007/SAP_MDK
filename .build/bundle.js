@@ -7,7 +7,27 @@
   \**************************************************************/
 /***/ ((module) => {
 
-module.exports = ""
+module.exports = "\nCustomer=Customers\nLanguage=EN"
+
+/***/ }),
+
+/***/ "./build.definitions/demosampleapp/i18n/i18n_en.properties":
+/*!*****************************************************************!*\
+  !*** ./build.definitions/demosampleapp/i18n/i18n_en.properties ***!
+  \*****************************************************************/
+/***/ ((module) => {
+
+module.exports = "\nLanguage=EN\nCustomer=Customers"
+
+/***/ }),
+
+/***/ "./build.definitions/demosampleapp/i18n/i18n_fi.properties":
+/*!*****************************************************************!*\
+  !*** ./build.definitions/demosampleapp/i18n/i18n_fi.properties ***!
+  \*****************************************************************/
+/***/ ((module) => {
+
+module.exports = "\nLanguage=FI\nCustomer=Asiakkaat"
 
 /***/ }),
 
@@ -51,6 +71,8 @@ let demosampleapp_actions_genericbannermessage_action = __webpack_require__(/*! 
 let demosampleapp_actions_genericmessagebox_action = __webpack_require__(/*! ./demosampleapp/Actions/GenericMessageBox.action */ "./build.definitions/demosampleapp/Actions/GenericMessageBox.action")
 let demosampleapp_actions_genericnavigation_action = __webpack_require__(/*! ./demosampleapp/Actions/GenericNavigation.action */ "./build.definitions/demosampleapp/Actions/GenericNavigation.action")
 let demosampleapp_actions_generictoastmessage_action = __webpack_require__(/*! ./demosampleapp/Actions/GenericToastMessage.action */ "./build.definitions/demosampleapp/Actions/GenericToastMessage.action")
+let demosampleapp_actions_languageswitchen_action = __webpack_require__(/*! ./demosampleapp/Actions/LanguageSwitchEN.action */ "./build.definitions/demosampleapp/Actions/LanguageSwitchEN.action")
+let demosampleapp_actions_languageswitchfi_action = __webpack_require__(/*! ./demosampleapp/Actions/LanguageSwitchFI.action */ "./build.definitions/demosampleapp/Actions/LanguageSwitchFI.action")
 let demosampleapp_actions_logging_loguploadfailure_action = __webpack_require__(/*! ./demosampleapp/Actions/Logging/LogUploadFailure.action */ "./build.definitions/demosampleapp/Actions/Logging/LogUploadFailure.action")
 let demosampleapp_actions_logging_loguploadsuccessful_action = __webpack_require__(/*! ./demosampleapp/Actions/Logging/LogUploadSuccessful.action */ "./build.definitions/demosampleapp/Actions/Logging/LogUploadSuccessful.action")
 let demosampleapp_actions_logging_uploadlog_action = __webpack_require__(/*! ./demosampleapp/Actions/Logging/UploadLog.action */ "./build.definitions/demosampleapp/Actions/Logging/UploadLog.action")
@@ -64,6 +86,8 @@ let demosampleapp_globals_application_appdefinition_version_global = __webpack_r
 let demosampleapp_globals_application_applicationname_global = __webpack_require__(/*! ./demosampleapp/Globals/Application/ApplicationName.global */ "./build.definitions/demosampleapp/Globals/Application/ApplicationName.global")
 let demosampleapp_globals_application_supportemail_global = __webpack_require__(/*! ./demosampleapp/Globals/Application/SupportEmail.global */ "./build.definitions/demosampleapp/Globals/Application/SupportEmail.global")
 let demosampleapp_globals_application_supportphone_global = __webpack_require__(/*! ./demosampleapp/Globals/Application/SupportPhone.global */ "./build.definitions/demosampleapp/Globals/Application/SupportPhone.global")
+let demosampleapp_i18n_i18n_en_properties = __webpack_require__(/*! ./demosampleapp/i18n/i18n_en.properties */ "./build.definitions/demosampleapp/i18n/i18n_en.properties")
+let demosampleapp_i18n_i18n_fi_properties = __webpack_require__(/*! ./demosampleapp/i18n/i18n_fi.properties */ "./build.definitions/demosampleapp/i18n/i18n_fi.properties")
 let demosampleapp_i18n_i18n_properties = __webpack_require__(/*! ./demosampleapp/i18n/i18n.properties */ "./build.definitions/demosampleapp/i18n/i18n.properties")
 let demosampleapp_jsconfig_json = __webpack_require__(/*! ./demosampleapp/jsconfig.json */ "./build.definitions/demosampleapp/jsconfig.json")
 let demosampleapp_pages_application_about_page = __webpack_require__(/*! ./demosampleapp/Pages/Application/About.page */ "./build.definitions/demosampleapp/Pages/Application/About.page")
@@ -91,6 +115,7 @@ let demosampleapp_rules_logging_togglelogging_js = __webpack_require__(/*! ./dem
 let demosampleapp_rules_logging_tracecategories_js = __webpack_require__(/*! ./demosampleapp/Rules/Logging/TraceCategories.js */ "./build.definitions/demosampleapp/Rules/Logging/TraceCategories.js")
 let demosampleapp_rules_logging_userlogsetting_js = __webpack_require__(/*! ./demosampleapp/Rules/Logging/UserLogSetting.js */ "./build.definitions/demosampleapp/Rules/Logging/UserLogSetting.js")
 let demosampleapp_rules_service_initialize_js = __webpack_require__(/*! ./demosampleapp/Rules/Service/Initialize.js */ "./build.definitions/demosampleapp/Rules/Service/Initialize.js")
+let demosampleapp_rules_switchlanguage_js = __webpack_require__(/*! ./demosampleapp/Rules/SwitchLanguage.js */ "./build.definitions/demosampleapp/Rules/SwitchLanguage.js")
 let demosampleapp_services_com_sap_edm_sampleservice_v4_service = __webpack_require__(/*! ./demosampleapp/Services/com_sap_edm_sampleservice_v4.service */ "./build.definitions/demosampleapp/Services/com_sap_edm_sampleservice_v4.service")
 let demosampleapp_styles_styles_css = __webpack_require__(/*! ./demosampleapp/Styles/Styles.css */ "./build.definitions/demosampleapp/Styles/Styles.css")
 let demosampleapp_styles_styles_less = __webpack_require__(/*! ./demosampleapp/Styles/Styles.less */ "./build.definitions/demosampleapp/Styles/Styles.less")
@@ -135,6 +160,8 @@ module.exports = {
 	demosampleapp_actions_genericmessagebox_action : demosampleapp_actions_genericmessagebox_action,
 	demosampleapp_actions_genericnavigation_action : demosampleapp_actions_genericnavigation_action,
 	demosampleapp_actions_generictoastmessage_action : demosampleapp_actions_generictoastmessage_action,
+	demosampleapp_actions_languageswitchen_action : demosampleapp_actions_languageswitchen_action,
+	demosampleapp_actions_languageswitchfi_action : demosampleapp_actions_languageswitchfi_action,
 	demosampleapp_actions_logging_loguploadfailure_action : demosampleapp_actions_logging_loguploadfailure_action,
 	demosampleapp_actions_logging_loguploadsuccessful_action : demosampleapp_actions_logging_loguploadsuccessful_action,
 	demosampleapp_actions_logging_uploadlog_action : demosampleapp_actions_logging_uploadlog_action,
@@ -148,6 +175,8 @@ module.exports = {
 	demosampleapp_globals_application_applicationname_global : demosampleapp_globals_application_applicationname_global,
 	demosampleapp_globals_application_supportemail_global : demosampleapp_globals_application_supportemail_global,
 	demosampleapp_globals_application_supportphone_global : demosampleapp_globals_application_supportphone_global,
+	demosampleapp_i18n_i18n_en_properties : demosampleapp_i18n_i18n_en_properties,
+	demosampleapp_i18n_i18n_fi_properties : demosampleapp_i18n_i18n_fi_properties,
 	demosampleapp_i18n_i18n_properties : demosampleapp_i18n_i18n_properties,
 	demosampleapp_jsconfig_json : demosampleapp_jsconfig_json,
 	demosampleapp_pages_application_about_page : demosampleapp_pages_application_about_page,
@@ -175,6 +204,7 @@ module.exports = {
 	demosampleapp_rules_logging_tracecategories_js : demosampleapp_rules_logging_tracecategories_js,
 	demosampleapp_rules_logging_userlogsetting_js : demosampleapp_rules_logging_userlogsetting_js,
 	demosampleapp_rules_service_initialize_js : demosampleapp_rules_service_initialize_js,
+	demosampleapp_rules_switchlanguage_js : demosampleapp_rules_switchlanguage_js,
 	demosampleapp_services_com_sap_edm_sampleservice_v4_service : demosampleapp_services_com_sap_edm_sampleservice_v4_service,
 	demosampleapp_styles_styles_css : demosampleapp_styles_styles_css,
 	demosampleapp_styles_styles_less : demosampleapp_styles_styles_less,
@@ -778,6 +808,35 @@ function Initialize(context) {
 
 /***/ }),
 
+/***/ "./build.definitions/demosampleapp/Rules/SwitchLanguage.js":
+/*!*****************************************************************!*\
+  !*** ./build.definitions/demosampleapp/Rules/SwitchLanguage.js ***!
+  \*****************************************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ SwitchLanguage)
+/* harmony export */ });
+/**
+ * Describe this function...
+ * @param {IClientAPI} clientAPI
+ */
+async function SwitchLanguage(clientAPI) {
+  let language = clientAPI.localizeText('Language') === 'EN' ? 'fi' : 'en'; // Toggle language
+
+  // Switch Language Action
+  await clientAPI.getPageProxy().executeAction({
+    "Name": language === 'fi' ? "/demosampleapp/Actions/LanguageSwitchFI.action" : "/demosampleapp/Actions/LanguageSwitchEN.action"
+  });
+
+  // Redraw the page to apply the language change
+  clientAPI.getPageProxy().redraw();
+}
+
+/***/ }),
+
 /***/ "./build.definitions/demosampleapp/Rules/com_sap_edm_sampleservice_v4/ErrorArchive_CheckForSyncError.js":
 /*!**************************************************************************************************************!*\
   !*** ./build.definitions/demosampleapp/Rules/com_sap_edm_sampleservice_v4/ErrorArchive_CheckForSyncError.js ***!
@@ -1125,7 +1184,7 @@ module.exports = {"Controls":[{"_Type":"Control.Type.SectionedTable","_Name":"Se
   \*********************************************************/
 /***/ ((module) => {
 
-module.exports = {"Controls":[{"FilterFeedbackBar":{"ShowAllFilters":false,"_Type":"Control.Type.FilterFeedbackBar"},"_Type":"Control.Type.SectionedTable","_Name":"SectionedTable0","Sections":[{"_Type":"Section.Type.ButtonTable","_Name":"SectionButtonTable0","Visible":true,"EmptySection":{"FooterVisible":false},"Separators":{"TopSectionSeparator":false,"BottomSectionSeparator":true,"HeaderSeparator":true,"FooterSeparator":true,"ControlSeparator":true},"Buttons":[{"_Type":"ButtonTable.Type.Button","_Name":"ButtonTableTypeButton0","Title":"Customers","Alignment":"Center","ButtonType":"Text","Semantic":"Tint","Image":"sap-icon://customer","ImagePosition":"Leading","FullWidth":false,"Visible":true,"Enabled":true,"OnPress":"/demosampleapp/Actions/NavToCustomers_List.action"}],"Layout":{"LayoutType":"Vertical","HorizontalAlignment":"Leading"}}]}],"_Type":"Page","_Name":"Main","ActionBar":{"Items":[{"_Type":"Control.Type.ActionBarItem","_Name":"ActionBarItem0","Caption":"User Menu","Icon":"sap-icon://customer","Position":"Right","IsIconCircular":false,"Visible":true,"OnPress":"/demosampleapp/Actions/Application/UserMenuPopover.action"}],"_Name":"ActionBar1","_Type":"Control.Type.ActionBar","Caption":"Main","PrefersLargeCaption":true}}
+module.exports = {"Controls":[{"FilterFeedbackBar":{"ShowAllFilters":false,"_Type":"Control.Type.FilterFeedbackBar"},"_Type":"Control.Type.SectionedTable","_Name":"SectionedTable0","Sections":[{"Separators":{"TopSectionSeparator":false,"BottomSectionSeparator":true,"HeaderSeparator":true,"FooterSeparator":true,"ControlSeparator":true},"Layout":{"LayoutType":"Vertical","HorizontalAlignment":"Leading"},"_Type":"Section.Type.ButtonTable","_Name":"SectionButtonTable0","Visible":true,"EmptySection":{"FooterVisible":false},"Buttons":[{"_Type":"ButtonTable.Type.Button","_Name":"ButtonTableTypeButton0","Title":"$(L,'Customer')","Alignment":"Center","ButtonType":"Text","Semantic":"Tint","Image":"sap-icon://customer","ImagePosition":"Leading","FullWidth":false,"Visible":true,"Enabled":true,"OnPress":"/demosampleapp/Actions/NavToCustomers_List.action"}]}]}],"_Type":"Page","_Name":"Main","ActionBar":{"Items":[{"_Type":"Control.Type.ActionBarItem","_Name":"ActionBarItem1","Caption":"$(L,'Language')","Position":"Right","IsIconCircular":false,"Visible":true,"OnPress":"/demosampleapp/Rules/SwitchLanguage.js"},{"_Type":"Control.Type.ActionBarItem","_Name":"ActionBarItem0","Caption":"User Menu","Icon":"sap-icon://customer","Position":"Right","IsIconCircular":false,"Visible":true,"OnPress":"/demosampleapp/Actions/Application/UserMenuPopover.action"}],"_Name":"ActionBar1","_Type":"Control.Type.ActionBar","Caption":"Main","PrefersLargeCaption":true}}
 
 /***/ }),
 
@@ -1135,7 +1194,7 @@ module.exports = {"Controls":[{"FilterFeedbackBar":{"ShowAllFilters":false,"_Typ
   \*******************************************/
 /***/ ((module) => {
 
-module.exports = {"_Name":"demosampleapp","Version":"/demosampleapp/Globals/Application/AppDefinition_Version.global","MainPage":"/demosampleapp/Pages/Main.page","OnLaunch":"/demosampleapp/Rules/Service/Initialize.js","OnWillUpdate":"/demosampleapp/Rules/Application/OnWillUpdate.js","OnDidUpdate":"/demosampleapp/Rules/Service/Initialize.js","Styles":"/demosampleapp/Styles/Styles.css","Localization":"/demosampleapp/i18n/i18n.properties","_SchemaVersion":"25.6","StyleSheets":{"Styles":{"css":"/demosampleapp/Styles/Styles.light.css","ios":"/demosampleapp/Styles/Styles.light.nss","android":"/demosampleapp/Styles/Styles.light.json"}},"SDKStyles":{"ios":"/demosampleapp/Styles/Styles.light.nss","android":"/demosampleapp/Styles/Styles.light.json"}}
+module.exports = {"MainPage":"/demosampleapp/Pages/Main.page","OnLaunch":["/demosampleapp/Rules/Service/Initialize.js"],"OnWillUpdate":"/demosampleapp/Rules/Application/OnWillUpdate.js","OnDidUpdate":"/demosampleapp/Rules/Service/Initialize.js","OnUserSwitch":"/demosampleapp/Actions/com_sap_edm_sampleservice_v4/Service/SyncStartedMessage.action","Styles":"/demosampleapp/Styles/Styles.css","Version":"/demosampleapp/Globals/Application/AppDefinition_Version.global","Localization":"/demosampleapp/i18n/i18n.properties","_SchemaVersion":"25.6","_Name":"demosampleapp","StyleSheets":{"Styles":{"css":"/demosampleapp/Styles/Styles.light.css","ios":"/demosampleapp/Styles/Styles.light.nss","android":"/demosampleapp/Styles/Styles.light.json"}},"SDKStyles":{"ios":"/demosampleapp/Styles/Styles.light.nss","android":"/demosampleapp/Styles/Styles.light.json"}}
 
 /***/ }),
 
@@ -1366,6 +1425,26 @@ module.exports = {"_Type":"Action.Type.Navigation","ActionResult":{"_Name":"Gene
 /***/ ((module) => {
 
 module.exports = {"_Type":"Action.Type.ToastMessage","ActionResult":{"_Name":"GenericToastMessage"},"Message":"Message"}
+
+/***/ }),
+
+/***/ "./build.definitions/demosampleapp/Actions/LanguageSwitchEN.action":
+/*!*************************************************************************!*\
+  !*** ./build.definitions/demosampleapp/Actions/LanguageSwitchEN.action ***!
+  \*************************************************************************/
+/***/ ((module) => {
+
+module.exports = {"_Type":"Action.Type.SetLanguage","ActionResult":{"_Name":"LanguageSwitch"},"Language":"en"}
+
+/***/ }),
+
+/***/ "./build.definitions/demosampleapp/Actions/LanguageSwitchFI.action":
+/*!*************************************************************************!*\
+  !*** ./build.definitions/demosampleapp/Actions/LanguageSwitchFI.action ***!
+  \*************************************************************************/
+/***/ ((module) => {
+
+module.exports = {"_Type":"Action.Type.SetLanguage","ActionResult":{"_Name":"LanguageSwitch"},"Language":"fi"}
 
 /***/ }),
 

@@ -11,5 +11,8 @@
             "visible": true,
             "width": 206
         }
+    },
+    "mdk.i18n": {
+        "displayLanguages": "i18n,i18n_en,18n_fi"
     }
 }
